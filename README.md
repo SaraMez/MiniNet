@@ -8,7 +8,8 @@ Connexion, Publications, Messages.
 1. `File > Open...` puis choisir le dossier `mininet` (IntelliJ reconnaît le `pom.xml`).
 2. Vérifier `File > Project Structure > Project SDK` : Java 17 ou plus.
 3. Clic droit sur `src/main/java/com/mininet/Main.java` > **Run 'Main.main()'** : la fenêtre s'ouvre.
-4. Options (`Run > Edit Configurations > Program arguments`) :
+4. 4.Au premier lancement, aucun compte n'existe : créer au moins deux comptes dans l'onglet Connexion (par exemple alice et bob), puis se connecter.
+5. Options (`Run > Edit Configurations > Program arguments`) :
    - `--trace` : affiche dans la console chaque événement publié et livré par le bus
    - `--demo` : scénario automatique de vérification (16 contrôles), sans fenêtre
 
@@ -59,12 +60,10 @@ c'est le diagramme de composants écrit en code.
 
 ## Documents
 
-- `docs/Rapport_MiniNet.pdf` : le rapport d'architecture
-- `docs/uml/` : les 9 diagrammes UML (sources PlantUML `.puml` et images `.png`)
+- `docs/MiniNet – Document d'architecture.pdf` : le rapport d'architecture
+- `docs/uml/` : les 7 diagrammes UML (sources PlantUML `.puml` et images `.png`)
 - `docs/captures/` : captures des trois onglets
 
-Pour modifier un diagramme : éditer le `.puml`, puis le coller sur planttext.com
-(ou utiliser le plugin PlantUML d'IntelliJ) pour régénérer l'image.
 
 ## Structure
 
